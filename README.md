@@ -4,9 +4,10 @@
 
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
-Dressbot and wear them from the Wardrobe, like the game's own clothes. The first
-set is **MechanicOfTheGods**: gold and crimson **War God** armour and the hooded
-**Black Wolf Coat**. More may follow.
+Dressbot and wear them from the Wardrobe, like the game's own clothes. There are
+two sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
+hooded **Black Wolf Coat**, and **Doomkanik Emperor**, white plate armour with a steel
+mask and a huge white cape.
 
 *This mod was called MechanicOfTheGods in version 1.0.*
 
@@ -33,6 +34,23 @@ set is **MechanicOfTheGods**: gold and crimson **War God** armour and the hooded
 - **Only looks:** no armour value, no other bonuses.
 - The coat has no sleeves, so the shoulder plates and gauntlets show.
 
+## Doomkanik Emperor set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Doomkanik Emperor Mask** | Riveted steel mask under a white hood |
+| Torso | **Doomkanik Emperor Cuirass** | White segmented plate, layered shoulders, bronze clasp |
+| Gloves | **Doomkanik Emperor Gauntlets** | White plated bracers and fingers over dark cloth |
+| Legs | **Doomkanik Emperor Legplates** | White leg plates, belt with a bronze crest, dark tabard |
+| Shoes | **Doomkanik Emperor Boots** | White plated boots |
+| Backpack | **Doomkanik Emperor Cape** | Floor-length white brocade cape with white fur and dark crests |
+
+![The Doomkanik Emperor set from the front and back](docs/doomkanik.jpg)
+
+![Close-up, front and cape](docs/doomkanik_views.jpg)
+
+The cape is long: it passes through the seat when you sit.
+
 ## Unlock
 
 Put a gold **Garment Box (Epic)** and 20 cotton in a **Dressbot**. You get a
@@ -42,6 +60,8 @@ it on at the **Wardrobe**.
 ![Unlocking a garment in the Dressbot](docs/dressbot.jpg)
 
 ![The garments in the Wardrobe](docs/wardrobe.jpg)
+
+![The Doomkanik Emperor Cape in the Wardrobe](docs/doomkanik_wardrobe.jpg)
 
 ## Install
 

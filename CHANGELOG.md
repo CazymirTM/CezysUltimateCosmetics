@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1 (2026-12-24)
+
+- New set, **Doomkanik Emperor**: Mask, Cuirass, Gauntlets, Legplates, Boots and a huge
+  white fur-trimmed Cape for the backpack slot. Unlocked like the first set.
+
 ## 1.0.1 (2026-12-24)
 
 - New name: MechanicOfTheGods is now **Cezy's Ultimate Cosmetics**, so that more

@@ -24,6 +24,8 @@ USE
 - MechanicOfTheGods set: War God Helm (Hat), War God Cuirass (Torso), War God
   Gauntlets (Gloves), War God Warskirt (Legs), War God Sandals (Shoes) and
   Black Wolf Coat (Backpack).
+- Doomkanik Emperor set: Mask (Hat), Cuirass (Torso), Gauntlets (Gloves),
+  Legplates (Legs), Boots (Shoes) and Cape (Backpack).
 - Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
   random epic garment you don't own yet, from this mod or from the game.
 - Wear: use a Wardrobe.
