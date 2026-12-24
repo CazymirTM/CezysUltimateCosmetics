@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 (2026-12-24)
+
+- New name: MechanicOfTheGods is now **Cezy's Ultimate Cosmetics**, so that more
+  cosmetics can join later. MechanicOfTheGods stays the name of the first set.
+- The file is now `CezysUltimateCosmetics.dll`. Delete
+  `SMLoader\mods\MechanicOfTheGods.dll` when you update. Unlocks and outfits stay.
+
 ## 1.0 (2026-12-24)
 
 - First release: six wearable garments for the Wardrobe. **War God Helm**,

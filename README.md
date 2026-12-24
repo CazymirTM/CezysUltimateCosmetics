@@ -1,16 +1,19 @@
 ![The War God set and the Black Wolf Coat](docs/hero.jpg)
 
-# MechanicOfTheGods
+# Cezy's Ultimate Cosmetics
 
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
-[SMLoader](https://github.com/CazymirTM/SMLoader): a gold and crimson **War God**
-armour set and the hooded **Black Wolf Coat**. You unlock them in the Dressbot
-and wear them from the Wardrobe, like the game's own clothes.
+[SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
+Dressbot and wear them from the Wardrobe, like the game's own clothes. The first
+set is **MechanicOfTheGods**: gold and crimson **War God** armour and the hooded
+**Black Wolf Coat**. More may follow.
+
+*This mod was called MechanicOfTheGods in version 1.0.*
 
 > Requires **SMLoader 1.5.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
 > Survival
 
-## The garments
+## MechanicOfTheGods set
 
 | Slot | Garment | |
 |---|---|---|
@@ -44,10 +47,13 @@ it on at the **Wardrobe**.
 
 1. Install [SMLoader](https://github.com/CazymirTM/SMLoader/releases) 1.5.0 or
    newer.
-2. Download the MechanicOfTheGods zip from **Releases**.
+2. Download the CezysUltimateCosmetics zip from **Releases**.
 3. Copy its `SMLoader` folder into your game folder and let it merge.
 
-**Uninstall:** delete `SMLoader\mods\MechanicOfTheGods.dll`. Your character
+**Update from MechanicOfTheGods 1.0:** delete
+`SMLoader\mods\MechanicOfTheGods.dll` first. Your unlocks and your outfit stay.
+
+**Uninstall:** delete `SMLoader\mods\CezysUltimateCosmetics.dll`. Your character
 wears default clothes in those slots. Your unlocks stay saved and come back if
 you reinstall.
 
@@ -57,7 +63,7 @@ you reinstall.
   see the garments. Reports are welcome.
 - It works together with SMWaystones, SMJobsSystem, WeaponsX and WokyMenu.
 - The mod doesn't change any game files. The game only shows clothes from its
-  own list; the mod adds its six garments to that check and nothing else. They
+  own list; the mod adds its own garments to that check and nothing else. They
   still have to be unlocked.
 - The garment names are in English in every language.
 - After a game update the mod may stop working until it's updated (see
@@ -65,12 +71,12 @@ you reinstall.
 
 ## Bugs and suggestions
 
-Open an [issue](https://github.com/CazymirTM/MechanicOfTheGods/issues). Please
+Open an [issue](https://github.com/CazymirTM/CezysUltimateCosmetics/issues). Please
 include your `SMLoader\loader.log`.
 
 ## License
 
-MechanicOfTheGods is **closed-source freeware**: free to use, but no re-uploads,
+Cezy's Ultimate Cosmetics is **closed-source freeware**: free to use, but no re-uploads,
 modified versions or reverse engineering. See [LICENSE](LICENSE). Please share
 the link to this page instead of the zip.
 

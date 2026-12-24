@@ -1,5 +1,5 @@
-MechanicOfTheGods - wearable cosmetics for Scrap Mechanic Survival
-==================================================================
+Cezy's Ultimate Cosmetics - wearable cosmetics for Scrap Mechanic Survival
+==========================================================================
 
 Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
 
@@ -14,13 +14,16 @@ INSTALL
    Steam -> right-click Scrap Mechanic -> Manage -> Browse local files.
 3. Copy the  SMLoader  folder from this zip into the game folder and allow it
    to merge with the existing SMLoader folder. It adds:
-     SMLoader\mods\MechanicOfTheGods.dll
+     SMLoader\mods\CezysUltimateCosmetics.dll
+
+Updating from MechanicOfTheGods 1.0 (the old name of this mod): delete
+SMLoader\mods\MechanicOfTheGods.dll first. Your unlocks and your outfit stay.
 
 USE
 ---
-- Garments: War God Helm (Hat), War God Cuirass (Torso), War God Gauntlets
-  (Gloves), War God Warskirt (Legs), War God Sandals (Shoes) and Black Wolf
-  Coat (Backpack).
+- MechanicOfTheGods set: War God Helm (Hat), War God Cuirass (Torso), War God
+  Gauntlets (Gloves), War God Warskirt (Legs), War God Sandals (Shoes) and
+  Black Wolf Coat (Backpack).
 - Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
   random epic garment you don't own yet, from this mod or from the game.
 - Wear: use a Wardrobe.
@@ -28,13 +31,13 @@ USE
 
 UNINSTALL
 ---------
-Delete  SMLoader\mods\MechanicOfTheGods.dll
+Delete  SMLoader\mods\CezysUltimateCosmetics.dll
 Your character wears default clothes in those slots. Your unlocks stay saved
 and come back if you reinstall.
 
 LICENCE
 -------
-MechanicOfTheGods is closed-source freeware (c) 2026 CeZeY22: free to use, but
-no re-uploads, modified versions or reverse engineering. See LICENSE.
+Cezy's Ultimate Cosmetics is closed-source freeware (c) 2026 CeZeY22: free to
+use, but no re-uploads, modified versions or reverse engineering. See LICENSE.
 
 Not affiliated with or endorsed by Axolot Games.
