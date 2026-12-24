@@ -1,0 +1,80 @@
+![The War God set and the Black Wolf Coat](docs/hero.jpg)
+
+# MechanicOfTheGods
+
+Wearable cosmetics for **Scrap Mechanic Survival**, built on
+[SMLoader](https://github.com/CazymirTM/SMLoader): a gold and crimson **War God**
+armour set and the hooded **Black Wolf Coat**. You unlock them in the Dressbot
+and wear them from the Wardrobe, like the game's own clothes.
+
+> Requires **SMLoader 1.5.0+** · Scrap Mechanic **1.1** (Steam, Windows x64) ·
+> Survival
+
+## The garments
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **War God Helm** | Gold helm with a crimson crest and a Greek key band |
+| Torso | **War God Cuirass** | Dark muscle plate with gold filigree, ram-horn shoulders, mail sleeves |
+| Gloves | **War God Gauntlets** | Gold bracers wrapped in chains, clawed fingers |
+| Legs | **War God Warskirt** | Crimson skirt with a gold key pattern, studded strips, gold greaves |
+| Shoes | **War God Sandals** | Crimson wraps, leather straps, gold toe and heel |
+| Backpack | **Black Wolf Coat** | Full black, hood up, black wolf fur around the neck |
+
+![The set from the front, side and back](docs/views.jpg)
+
+![The Black Wolf Coat from the front, side and back](docs/coat.jpg)
+
+- **Mix them** with each other and with the game's clothes.
+- **Both character bodies** have their own fit.
+- **Only looks:** no armour value, no other bonuses.
+- The coat has no sleeves, so the shoulder plates and gauntlets show.
+
+## Unlock
+
+Put a gold **Garment Box (Epic)** and 20 cotton in a **Dressbot**. You get a
+random epic garment you don't own yet, from this mod or from the game. Then put
+it on at the **Wardrobe**.
+
+![Unlocking a garment in the Dressbot](docs/dressbot.jpg)
+
+![The garments in the Wardrobe](docs/wardrobe.jpg)
+
+## Install
+
+1. Install [SMLoader](https://github.com/CazymirTM/SMLoader/releases) 1.5.0 or
+   newer.
+2. Download the MechanicOfTheGods zip from **Releases**.
+3. Copy its `SMLoader` folder into your game folder and let it merge.
+
+**Uninstall:** delete `SMLoader\mods\MechanicOfTheGods.dll`. Your character
+wears default clothes in those slots. Your unlocks stay saved and come back if
+you reinstall.
+
+## Good to know
+
+- **Co-op hasn't been tested yet.** Other players most likely need the mod to
+  see the garments. Reports are welcome.
+- It works together with SMWaystones, SMJobsSystem, WeaponsX and WokyMenu.
+- The mod doesn't change any game files. The game only shows clothes from its
+  own list; the mod adds its six garments to that check and nothing else. They
+  still have to be unlocked.
+- The garment names are in English in every language.
+- After a game update the mod may stop working until it's updated (see
+  `SMLoader\loader.log`).
+
+## Bugs and suggestions
+
+Open an [issue](https://github.com/CazymirTM/MechanicOfTheGods/issues). Please
+include your `SMLoader\loader.log`.
+
+## License
+
+MechanicOfTheGods is **closed-source freeware**: free to use, but no re-uploads,
+modified versions or reverse engineering. See [LICENSE](LICENSE). Please share
+the link to this page instead of the zip.
+
+Made with the help of AI (Claude Code for the code and models; ComfyUI for
+concepts and textures).
+
+*Not affiliated with or endorsed by Axolot Games.*

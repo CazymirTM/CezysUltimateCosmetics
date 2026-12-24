@@ -1,0 +1,40 @@
+MechanicOfTheGods - wearable cosmetics for Scrap Mechanic Survival
+==================================================================
+
+Made for Scrap Mechanic 1.1 (Steam, Windows 64-bit).
+
+REQUIRES SMLoader 1.5.0 or newer: https://github.com/CazymirTM/SMLoader
+CO-OP: not tested yet. Other players most likely need the mod to see the
+       garments.
+
+INSTALL
+-------
+1. Install SMLoader 1.5.0 or newer first (see its README).
+2. Open your game folder:
+   Steam -> right-click Scrap Mechanic -> Manage -> Browse local files.
+3. Copy the  SMLoader  folder from this zip into the game folder and allow it
+   to merge with the existing SMLoader folder. It adds:
+     SMLoader\mods\MechanicOfTheGods.dll
+
+USE
+---
+- Garments: War God Helm (Hat), War God Cuirass (Torso), War God Gauntlets
+  (Gloves), War God Warskirt (Legs), War God Sandals (Shoes) and Black Wolf
+  Coat (Backpack).
+- Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
+  random epic garment you don't own yet, from this mod or from the game.
+- Wear: use a Wardrobe.
+- They only change your looks.
+
+UNINSTALL
+---------
+Delete  SMLoader\mods\MechanicOfTheGods.dll
+Your character wears default clothes in those slots. Your unlocks stay saved
+and come back if you reinstall.
+
+LICENCE
+-------
+MechanicOfTheGods is closed-source freeware (c) 2026 CeZeY22: free to use, but
+no re-uploads, modified versions or reverse engineering. See LICENSE.
+
+Not affiliated with or endorsed by Axolot Games.
