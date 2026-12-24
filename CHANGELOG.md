@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.2 (2026-12-24)
+
+- New set, **Doomkanik**: Mask, Tunic, Gauntlets, Greaves, Boots and a long green
+  Cloak for the backpack slot. Unlocked like the other sets.
+
 ## 1.1 (2026-12-24)
 
 - New set, **Doomkanik Emperor**: Mask, Cuirass, Gauntlets, Legplates, Boots and a huge

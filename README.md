@@ -5,9 +5,10 @@
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
 Dressbot and wear them from the Wardrobe, like the game's own clothes. There are
-two sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
-hooded **Black Wolf Coat**, and **Doomkanik Emperor**, white plate armour with a steel
-mask and a huge white cape.
+three sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
+hooded **Black Wolf Coat**; **Doomkanik Emperor**, white plate armour with a steel
+mask and a huge white cape; and **Doomkanik**, steel armour over a green tunic with a
+hooded green cloak.
 
 *This mod was called MechanicOfTheGods in version 1.0.*
 
@@ -51,6 +52,22 @@ mask and a huge white cape.
 
 The cape is long: it passes through the seat when you sit.
 
+## Doomkanik set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Doomkanik Mask** | Riveted steel mask under a green hood |
+| Torso | **Doomkanik Tunic** | Green tunic with a tiled front, mail sleeves, steel shoulders |
+| Gloves | **Doomkanik Gauntlets** | Riveted steel bracers and fingers over dark leather |
+| Legs | **Doomkanik Greaves** | Green skirt and trousers, wide leather belt, steel knees and shins |
+| Shoes | **Doomkanik Boots** | Steel plated boots |
+| Backpack | **Doomkanik Cloak** | Long green cloak with a scarf collar, two steel clasps and a chain |
+
+![The Doomkanik set: front, close-up and cloak](docs/doomkanik_classic.jpg)
+
+You can swap pieces between the two Doomkanik sets. This cloak also passes through
+the seat when you sit.
+
 ## Unlock
 
 Put a gold **Garment Box (Epic)** and 20 cotton in a **Dressbot**. You get a
@@ -62,6 +79,8 @@ it on at the **Wardrobe**.
 ![The garments in the Wardrobe](docs/wardrobe.jpg)
 
 ![The Doomkanik Emperor Cape in the Wardrobe](docs/doomkanik_wardrobe.jpg)
+
+![The Doomkanik Mask in the Wardrobe](docs/doomkanik_classic_wardrobe.jpg)
 
 ## Install
 
