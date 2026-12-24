@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.3 (2026-12-25)
+
+- New set, **Mecha Mechanic**: Helmet, Chestplate, Gauntlets, Dungarees, Boots and
+  a **Cannon Pack** with six arms for the backpack slot. Its lights glow in the dark
+  and the arms move by themselves.
+  Unlocked like the other sets.
+
 ## 1.2 (2026-12-24)
 
 - New set, **Doomkanik**: Mask, Tunic, Gauntlets, Greaves, Boots and a long green

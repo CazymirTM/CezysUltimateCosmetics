@@ -5,10 +5,11 @@
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
 Dressbot and wear them from the Wardrobe, like the game's own clothes. There are
-three sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
+four sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
 hooded **Black Wolf Coat**; **Doomkanik Emperor**, white plate armour with a steel
-mask and a huge white cape; and **Doomkanik**, steel armour over a green tunic with a
-hooded green cloak.
+mask and a huge white cape; **Doomkanik**, steel armour over a green tunic with a
+hooded green cloak; and **Mecha Mechanic**, a powered suit built from the mechanic's
+orange dungarees, with glowing lights and six cannon arms on its back.
 
 *This mod was called MechanicOfTheGods in version 1.0.*
 
@@ -67,6 +68,24 @@ The cape is long: it passes through the seat when you sit.
 
 You can swap pieces between the two Doomkanik sets. This cloak also passes through
 the seat when you sit.
+
+## Mecha Mechanic set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Mecha Mechanic Helmet** | Orange hard hat with a lamp over a golden face plate with glowing eyes |
+| Torso | **Mecha Mechanic Chestplate** | Red armour, orange bib and straps, a glowing reactor in a cog |
+| Gloves | **Mecha Mechanic Gauntlets** | Red armoured gloves with a light in each palm |
+| Legs | **Mecha Mechanic Dungarees** | Orange and red leg plates over hoses, tool belt with a spanner |
+| Shoes | **Mecha Mechanic Boots** | Armoured work boots with orange toe caps |
+| Backpack | **Mecha Mechanic Cannon Pack** | Reactor pack with six jointed arms that sway and look around, each with a glowing energy cannon |
+
+![The Mecha Mechanic set by day](docs/mecha.jpg)
+
+![The lights at night](docs/mecha_night.jpg)
+
+The lights glow in the dark, and the cannon arms move by themselves, faster when you run. The cannons are
+only for looks: they don't shoot.
 
 ## Unlock
 

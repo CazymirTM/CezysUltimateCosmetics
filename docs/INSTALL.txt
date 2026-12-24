@@ -28,6 +28,8 @@ USE
   Legplates (Legs), Boots (Shoes) and Cape (Backpack).
 - Doomkanik set: Mask (Hat), Tunic (Torso), Gauntlets (Gloves), Greaves (Legs),
   Boots (Shoes) and Cloak (Backpack).
+- Mecha Mechanic set: Helmet (Hat), Chestplate (Torso), Gauntlets (Gloves),
+  Dungarees (Legs), Boots (Shoes) and Cannon Pack (Backpack).
 - Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
   random epic garment you don't own yet, from this mod or from the game.
 - Wear: use a Wardrobe.
