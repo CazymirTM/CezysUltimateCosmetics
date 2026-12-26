@@ -30,6 +30,10 @@ USE
   Boots (Shoes) and Cloak (Backpack).
 - Mecha Mechanic set: Helmet (Hat), Chestplate (Torso), Gauntlets (Gloves),
   Dungarees (Legs), Boots (Shoes) and Cannon Pack (Backpack).
+- Cinder Tyrant set: Helm (Hat), Cuirass (Torso), Gauntlets (Gloves), Legplates
+  (Legs), Boots (Shoes) and Twin Glaive (Backpack).
+- Eclipse Warden set: Mask (Hat), Armor (Torso), Gauntlets (Gloves), Trousers
+  (Legs), Boots (Shoes) and Coat (Backpack).
 - Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
   random epic garment you don't own yet, from this mod or from the game.
 - Wear: use a Wardrobe.

@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.4 (2026-12-27)
+
+- New set, **Cinder Tyrant**: Helm, Cuirass, Gauntlets, Legplates, Boots and a
+  **Twin Glaive** for the backpack slot. Its embers glow in the dark.
+  Unlocked like the other sets.
+- New set, **Eclipse Warden**: Mask, Armor, Gauntlets, Trousers, Boots and a torn
+  **Coat** for the backpack slot. Glowing wisps circle its forearms.
+
 ## 1.3 (2026-12-25)
 
 - New set, **Mecha Mechanic**: Helmet, Chestplate, Gauntlets, Dungarees, Boots and

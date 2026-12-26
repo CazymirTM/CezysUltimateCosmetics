@@ -5,11 +5,14 @@
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
 Dressbot and wear them from the Wardrobe, like the game's own clothes. There are
-four sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
+six sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
 hooded **Black Wolf Coat**; **Doomkanik Emperor**, white plate armour with a steel
 mask and a huge white cape; **Doomkanik**, steel armour over a green tunic with a
-hooded green cloak; and **Mecha Mechanic**, a powered suit built from the mechanic's
-orange dungarees, with glowing lights and six cannon arms on its back.
+hooded green cloak; **Mecha Mechanic**, a powered suit built from the mechanic's
+orange dungarees, with glowing lights and six cannon arms on its back;
+**Cinder Tyrant**, a warlord's black stone plate with glowing embers and a huge
+twin-bladed glaive; and **Eclipse Warden**, dark tactical armour with violet energy,
+a silver moon crest and a torn coat.
 
 *This mod was called MechanicOfTheGods in version 1.0.*
 
@@ -86,6 +89,34 @@ the seat when you sit.
 
 The lights glow in the dark, and the cannon arms move by themselves, faster when you run. The cannons are
 only for looks: they don't shoot.
+
+## Cinder Tyrant set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Cinder Tyrant Helm** | Closed stone helm with burning eyes and a crown of seven spires |
+| Torso | **Cinder Tyrant Cuirass** | Layered stone plates over embers, stepped horned shoulders |
+| Gloves | **Cinder Tyrant Gauntlets** | Horned bracers, clawed fingers, an ember on each hand |
+| Legs | **Cinder Tyrant Legplates** | Hanging stone plates with copper edges, horned knees |
+| Shoes | **Cinder Tyrant Boots** | Stone plated boots with copper bands |
+| Backpack | **Cinder Tyrant Twin Glaive** | Long staff with a crescent blade at each end |
+
+![The Cinder Tyrant set: front, close-up and back](docs/cinder.jpg)
+
+The glaive is only for looks: you can't fight with it.
+
+## Eclipse Warden set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Eclipse Warden Mask** | Closed angular mask with narrow glowing eyes and a silver crescent crest |
+| Torso | **Eclipse Warden Armor** | Layered plates, broken-eclipse insignia, chest strap, a larger right shoulder |
+| Gloves | **Eclipse Warden Gauntlets** | Forearm plates, silver knuckles, wisps of energy that circle the arms |
+| Legs | **Eclipse Warden Trousers** | Combat trousers, knee guards, belt with pouches |
+| Shoes | **Eclipse Warden Boots** | Armoured boots |
+| Backpack | **Eclipse Warden Coat** | Sleeveless coat, long on the left and short on the right, torn hem, violet lining |
+
+![The Eclipse Warden set: front, close-up and back](docs/eclipse.jpg)
 
 ## Unlock
 
