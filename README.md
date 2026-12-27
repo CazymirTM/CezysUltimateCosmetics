@@ -5,14 +5,15 @@
 Wearable cosmetics for **Scrap Mechanic Survival**, built on
 [SMLoader](https://github.com/CazymirTM/SMLoader). You unlock them in the
 Dressbot and wear them from the Wardrobe, like the game's own clothes. There are
-six sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
+seven sets: **MechanicOfTheGods**, gold and crimson **War God** armour with the
 hooded **Black Wolf Coat**; **Doomkanik Emperor**, white plate armour with a steel
 mask and a huge white cape; **Doomkanik**, steel armour over a green tunic with a
 hooded green cloak; **Mecha Mechanic**, a powered suit built from the mechanic's
 orange dungarees, with glowing lights and six cannon arms on its back;
 **Cinder Tyrant**, a warlord's black stone plate with glowing embers and a huge
-twin-bladed glaive; and **Eclipse Warden**, dark tactical armour with violet energy,
-a silver moon crest and a torn coat.
+twin-bladed glaive; **Eclipse Warden**, dark tactical armour with violet energy,
+a silver moon crest and a torn coat; and **Beacon Vanguard**, a lighthouse keeper in
+armour with a lantern helm and a tall painted shield on the back.
 
 *This mod was called MechanicOfTheGods in version 1.0.*
 
@@ -117,6 +118,24 @@ The glaive is only for looks: you can't fight with it.
 | Backpack | **Eclipse Warden Coat** | Sleeveless coat, long on the left and short on the right, torn hem, violet lining |
 
 ![The Eclipse Warden set: front, close-up and back](docs/eclipse.jpg)
+
+## Beacon Vanguard set
+
+| Slot | Garment | |
+|---|---|---|
+| Hat | **Beacon Vanguard Helm** | Wide-brimmed open helm with a lit lantern on top and a quilted coif |
+| Torso | **Beacon Vanguard Cuirass** | Teal enamel breastplate with a brass lighthouse medallion, cracked ivory shoulders, quilted sleeves |
+| Gloves | **Beacon Vanguard Gauntlets** | Leather gloves, brass knuckle bar, strapped bracers with a lamp |
+| Legs | **Beacon Vanguard Coat Tails** | Quilted skirt with brass hems, buckled belt, ivory knee plates, enamel greaves |
+| Shoes | **Beacon Vanguard Boots** | Leather boots with ivory toe caps |
+| Backpack | **Beacon Vanguard Tower Shield** | Six-sided shield with a lighthouse in relief and a glowing lens, worn on the back |
+
+![The Beacon Vanguard set: front, close-up and back](docs/vanguard.jpg)
+
+![The shield at night](docs/vanguard_night.jpg)
+
+The shield's beams, its rim and all the lamps glow in the dark. The shield is only for looks: it doesn't
+block hits.
 
 ## Unlock
 

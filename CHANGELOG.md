@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.5 (2026-12-27)
+
+- New set, **Beacon Vanguard**: Helm, Cuirass, Gauntlets, Coat Tails, Boots and a
+  **Tower Shield** worn on the back (backpack slot). The shield and
+  the lamps glow in the dark.
+  Unlocked like the other sets.
+
 ## 1.4 (2026-12-27)
 
 - New set, **Cinder Tyrant**: Helm, Cuirass, Gauntlets, Legplates, Boots and a

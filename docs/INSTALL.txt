@@ -34,6 +34,9 @@ USE
   (Legs), Boots (Shoes) and Twin Glaive (Backpack).
 - Eclipse Warden set: Mask (Hat), Armor (Torso), Gauntlets (Gloves), Trousers
   (Legs), Boots (Shoes) and Coat (Backpack).
+- Beacon Vanguard set: Helm (Hat), Cuirass (Torso), Gauntlets (Gloves), Coat
+  Tails (Legs), Boots (Shoes) and Tower Shield (Backpack). The shield is only
+  for looks.
 - Unlock: put a gold Garment Box (Epic) and 20 cotton in a Dressbot. You get a
   random epic garment you don't own yet, from this mod or from the game.
 - Wear: use a Wardrobe.
